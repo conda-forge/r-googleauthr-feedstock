@@ -3,7 +3,7 @@
 
 package:
   name: r-googleauthr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c0d4f7e1189fb384e9ffd38a06c1b89dc5fc13b3e1246fe7c0eec8f3c2b9e07e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
